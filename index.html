@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Match Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Memory Match Game</h1>
+
+  <!-- Game Stats -->
+  <div class="game-stats">
+    <div class="stat">Moves: <span id="move-count">0</span></div>
+    <div class="stat">Time: <span id="timer">00:00</span></div>
+    <div class="stat">Best: <span id="best-score">--</span></div>
+  </div>
+
+  <!-- Difficulty Selector -->
+  <div class="difficulty-selector">
+    <label for="difficulty">Difficulty:</label>
+    <select id="difficulty">
+      <option value="4" selected>Easy (4x4)</option>
+      <option value="6">Hard (6x6)</option>
+    </select>
+  </div>
+
+  <!-- Game Board -->
+  <div id="game-board"></div>
+
+  <!-- Victory Modal -->
+  <div id="victory-modal" class="hidden">
+    <div class="modal-content">
+      <h2>🎉 You Won! 🎉</h2>
+      <p>Moves: <span id="final-moves"></span></p>
+      <p>Time: <span id="final-time"></span></p>
+      <button id="restart-btn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
